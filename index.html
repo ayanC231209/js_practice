@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Document</title>
+    <title>Borolox</title>
 </head>
 <body>
     <header>
@@ -17,7 +17,11 @@
     </header>
 
     <main>
-         <div class="shadow-lg mt-5 bg-[#f5f5f5] max-w-[80%] mx-auto">
+         <div class="shadow-lg mt-5 bg-[#f5f5f5] max-w-[80%] mx-auto mb-10">
+
+            <div class="text-5xl text-center px-2 py-10 bg-black text-white">
+                Total amount $<span>100</span>
+            </div>
             <div class="      md:flex  justify-center gap-10 py-10 px-5 ">
                 <fieldset class="fieldset bg-green-200 border-base-300 rounded-box max-w-[80%] sm:w-xs border p-4 mb-5 md:mb-0 mx-auto md:mx-0 ">
                     <legend class="fieldset-legend shadow-lg rounded-sm text-lg bg-green-400">Deposit</legend>
@@ -41,6 +45,47 @@
                     <button class="btn btn-neutral mt-4">Withdraw</button>
                   </fieldset>
                   
+            </div>
+
+            <div class="max-w-[70%] mx-auto py-10 ">
+                
+                <div class="text-2xl text-center font-bold pb-5"> Transaction History</div> 
+                <div class="overflow-x-auto ">
+                    <table class="table">
+                      <!-- head -->
+                      <thead>
+                        <tr class="bg-slate-600 text-white">
+                          <th ></th>
+                          <th class="text-xl">Time</th>
+                          <th class="text-xl">Type</th>
+                          <th class="text-xl">Amount</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <!-- row 1 -->
+                        <tr class=" text-xl bg-green-400">
+                          <th>1</th>
+                          <td >
+                            <div>11/12/25</div>
+                            <div>23:24</div>
+                          </td>
+                          <td>Deposit</td>
+                          <td>$<span>500</span> </td>
+                        </tr>
+                        <!-- row 2 -->
+                        <tr class=" text-xl bg-rose-400">
+                            <th>2</th>
+                            <td >
+                              <div>11/12/25</div>
+                              <div>23:24</div>
+                            </td>
+                            <td>Withdraw</td>
+                            <td>$<span>500</span> </td>
+                          </tr>
+                        
+                      </tbody>
+                    </table>
+                  </div>
             </div>
          </div>
        
